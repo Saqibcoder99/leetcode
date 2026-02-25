@@ -1,0 +1,21 @@
+
+                         //Two sum
+
+//Answer 1
+
+var twoSum = function (nums, target) {
+    for (i = 0; i < nums.length; i++) {
+
+
+        for (j = i + 1; j < nums.length; j++) {
+
+            var isAdditionFound = nums[i] + nums[j] === target;
+            if (isAdditionFound) return ([i, j])
+        }
+    }
+};
+
+
+twoSum([2, 7, 11, 15], 9)
+
+
